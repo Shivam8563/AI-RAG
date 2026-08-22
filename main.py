@@ -34,8 +34,6 @@ def main():
     
         if user_input.lower() == "exit":
             break
-        else
-            break
     
         results = search(user_input, data, 1)
     
